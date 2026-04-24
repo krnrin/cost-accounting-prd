@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "5f14c51bb46837d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "090b18c073dbbfc7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58258b023e60f05c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "成本因素.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "成本因素"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b151261c5d37b05b",
+    "type": "split",
+    "children": [
+      {
+        "id": "10264694916afe8a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a9ae3f1cdc59895",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "1763dbc6509dfe74",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "6c9c7cf7afe6e3c4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ce5a6e867229e632",
+    "type": "split",
+    "children": [
+      {
+        "id": "0164ce2f228e9e31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a5a74461f0e34f31",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "欢迎.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "欢迎 的反向链接列表"
+            }
+          },
+          {
+            "id": "7db562ab71ad7320",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "欢迎 的出链列表"
+            }
+          },
+          {
+            "id": "cb5444a50b2cb67c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "8f86ad790eef3529",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "1612b327e114d377",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "成本核算动态模型引擎逻辑确认.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "成本核算动态模型引擎逻辑确认 的大纲"
+            }
+          },
+          {
+            "id": "834f9d743af28c09",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 210.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "publish:发布更改": false,
+      "claudian:Open Claudian": false
+    }
+  },
+  "active": "58258b023e60f05c",
+  "lastOpenFiles": [
+    "Kimi_Agent_成本管理程序梳理/维度A_成本依赖关系.md.tmp.38800.1776996924481",
+    "成本因素影响关系与开发计划.md",
+    "成本因素影响关系与开发计划.md.tmp.38800.1776996886156",
+    "成本核算动态模型引擎逻辑确认.md",
+    "成本因素.md",
+    "成本管理程序_业务逻辑梳理/维度D_预警异常分析.md",
+    "成本管理程序_业务逻辑梳理/维度C_状态流转分析.md",
+    "成本管理程序_业务逻辑梳理/维度B_流程时序分析.md",
+    "成本管理程序_业务逻辑梳理/成本管理程序_业务逻辑梳理.md",
+    "成本管理程序_业务逻辑梳理/维度A_成本依赖关系.md",
+    "成本管理程序_业务逻辑梳理/成本管理程序_业务逻辑梳理.docx",
+    "成本管理程序_业务逻辑梳理/plan.md",
+    "成本管理程序_业务逻辑梳理",
+    "新建文件夹/成本管理程序_业务逻辑梳理.docx",
+    "新建文件夹/plan.md",
+    "新建文件夹/维度B_流程时序分析.md",
+    "新建文件夹/维度C_状态流转分析.md",
+    "新建文件夹/维度A_成本依赖关系.md",
+    "新建文件夹/维度D_预警异常分析.md",
+    "新建文件夹/成本管理程序_业务逻辑梳理.md",
+    "新建文件夹",
+    "E281 Playwright 测试进展 2026-04-22.md",
+    "E281 Playwright 测试进展 2026-04-22.md.tmp.13392.1776858620930",
+    "Cost Accounting Dynamic Model — 功能审计与修复记录.md",
+    "Cost Accounting Dynamic Model — 功能审计与修复记录.md.tmp.5668.1776800717553",
+    "Cost Accounting Dynamic Model — 功能审计与修复记录.md.tmp.5668.1776800584704",
+    "Cost Accounting Dynamic Model — 功能审计与修复记录.md.tmp.21172.1776794540222",
+    "Cost Accounting Dynamic Model — 功能审计与修复记录.md.tmp.21172.1776794435330",
+    "欢迎.md"
+  ]
+}

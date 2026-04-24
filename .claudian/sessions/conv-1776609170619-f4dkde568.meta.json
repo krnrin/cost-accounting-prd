@@ -1,0 +1,24 @@
+{
+  "id": "conv-1776609170619-f4dkde568",
+  "providerId": "claude",
+  "title": "你好！",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1776609170631,
+  "updatedAt": 1776791915804,
+  "lastResponseAt": 1776791915804,
+  "sessionId": "ade4ce62-355e-4e63-afc2-5aad60fe1a98",
+  "providerState": {
+    "providerSessionId": "ade4ce62-355e-4e63-afc2-5aad60fe1a98"
+  },
+  "currentNote": "成本核算动态模型引擎逻辑确认.md",
+  "usage": {
+    "model": "default",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}
